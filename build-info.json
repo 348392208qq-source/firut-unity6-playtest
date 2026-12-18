@@ -1,0 +1,12 @@
+{
+  "editor": "6000.7.0f1",
+  "gameVersion": "0.3.0",
+  "buildCompletedLocal": "2026-12-19T01:57:02+08:00",
+  "platform": "WebGL",
+  "files": {
+    "0d73712b2ee89199eb51e196e0b52262.framework.js.unityweb": "08c5cba64daecba23a01ee5d731722bdb7865e73d06d0618860bc18ae1e51f8f",
+    "19d85776ee2eb969d08429537b4b6df2.loader.js": "f31b7f3e78f520e1a92d3b56a2355a24b06221af4f1672842767af3648ba7d63",
+    "2239cdb36ab6b3df1eb96a2d6a5b7841.data.unityweb": "dfc452aaadef7449e81e58e317a48b2d1f1a9917fd267bc37be5408318a1e427",
+    "88076a8f5f0d73bb8f45efa2c484bab2.wasm.unityweb": "3feab4dccc7e743556f33f086c5d8f506f869e37f5347b6f3ce7feb686b24166"
+  }
+}
